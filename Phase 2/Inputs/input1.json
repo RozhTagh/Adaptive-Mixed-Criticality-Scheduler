@@ -1,0 +1,45 @@
+{
+  "context_switch_time": 0,
+  "tasks": [
+    {
+      "taskId": 1,
+      "executionTime": 1,
+      "period": 4,
+      "criticality": "High"
+    },
+    {
+      "taskId": 2,
+      "executionTime": 2,
+      "period": 6,
+      "criticality": "Low"
+    },
+    {
+      "taskId": 3,
+      "executionTime": 2,
+      "releasedTime": 2,
+      "deadline": 6,
+      "criticality": "High"
+    },
+    {
+      "taskId": 4,
+      "executionTime": 1,
+      "releasedTime": 8,
+      "deadline": 4,
+      "criticality": "Low"
+    },
+    {
+      "taskId": 5,
+      "executionTime": 2,
+      "releasedTime": 12,
+      "deadline": 7,
+      "criticality": "High"
+    },
+    {
+      "taskId": 6,
+      "executionTime": 1,
+      "releasedTime": 19,
+      "deadline": 5,
+      "criticality": "Low"
+    }
+  ]
+}

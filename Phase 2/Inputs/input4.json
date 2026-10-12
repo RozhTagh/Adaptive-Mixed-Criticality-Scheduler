@@ -1,0 +1,40 @@
+{
+  "context_switch_time": 1,
+  "tasks": [
+    {
+      "taskId": 1,
+      "executionTime": 5,
+      "period": 15,
+      "criticality": "High"
+    },
+    {
+      "taskId": 2,
+      "executionTime": 4,
+      "period": 20,
+      "criticality": "Low"
+    },
+    {
+      "taskId": 3,
+      "executionTime": 3,
+      "releasedTime": 0,
+      "deadline": 15,
+      "criticality": "High"
+    },
+    {
+      "taskId": 4,
+      "executionTime": 7,
+      "releasedTime": 20,
+      "deadline": 25,
+      "criticality": "Low",
+      "dependsOn": []
+    },
+    {
+      "taskId": 5,
+      "executionTime": 1,
+      "releasedTime": 45,
+      "deadline": 10,
+      "criticality": "High",
+      "dependsOn": []
+    }
+  ]
+}
